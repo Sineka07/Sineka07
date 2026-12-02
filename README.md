@@ -159,8 +159,10 @@ Interested in **full-stack development** and always eager to improve and learn s
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sineka07&theme=react-dark&hide_border=true&bg_color=0D1117&color=8B5CF6&line=8B5CF6&point=FFFFFF&area=true&area_color=8B5CF6&title_color=8B5CF6" alt="Activity Graph" />
-
+<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sineka07&theme=react-dark&hide_border=true&bg_color=0D1117&color=8B5CF6&line=8B5CF6&point=FFFFFF&area=true&area_color=8B5CF6&title_color=8B5CF6" alt="Activity Graph" /> -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Sineka07/Sineka07/output/snake.svg" alt="GitHub Snake" />
+</div>
 </div>
 
 <div align="center">
