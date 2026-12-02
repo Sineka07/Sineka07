@@ -109,24 +109,38 @@ Interested in **full-stack development** and always eager to improve and learn s
       🔗 <a href="https://github.com/Sineka07/expense-tracker" target="_blank">View →</a>
     </td>
   </tr>
+
+  <tr>
+    <td><b>AI INTERVIEW PLATFORM</b><br><i>AI-Powered Interview Preparation Platform</i></td>
+    <td>
+      A full-stack AI-powered interview platform that analyzes uploaded resumes and generates personalized interview questions based on candidates' skills and experience. It provides interactive interview sessions with voice and camera integration, answer tracking, performance analysis, and AI-driven feedback to help candidates improve their interview skills.
+    </td>
+    <td>
+      REACT • JAVA • SPRING BOOT • SPRING SECURITY • JWT • MYSQL • AI API
+    </td>
+    <td>
+      🔗 <a href="https://github.com/Sineka07/AI-Interview_Platform" target="_blank">View →</a>
+    </td>
+</tr>
 </table>
 
 ##  DSA & Problem Solving Achievements
 
-###  **1207+ Problems Solved Across Platforms**
+### **2,731+ Problems Solved Across Platforms**
 
 | Platform | Problems Solved | Max Rating |
 |----------|----------------|------------|
-| **LeetCode** | 550+ | 1977 |
-| **CodeChef** | 1500+ | 1522 |
-| **CodeForces** | 60+ | 1110 |
-| **GeeksForGeeks** | 380+ | - |
+| **LeetCode** | Verify on Codolio | 1798 |
+| **CodeChef** | 1,569 | 1618 |
+| **CodeForces** | 52 | 1010 |
+| **GeeksForGeeks** | 189+ | - |
+| **CodeStudio** |  -  | 1579 |
+| **AtCoder** | - | 90 |
 
 ###  **Hackathon Achievements**
-- **1st Place** - CodeSmash (Inter-college DSA Hackathon)
-- 🥈 **Runner-Up** - 24-hour National Hackathon at AMC Engineering College, Bengaluru
-
----
+- 🥈 **2nd Place (Runner-Up) – Sprintathon**
+  - Secured 2nd place in a competitive hackathon.
+  - Awarded a cash prize of **₹3,000**.
 
 ##  GitHub Analytics
 
@@ -172,11 +186,12 @@ Interested in **full-stack development** and always eager to improve and learn s
 ---
 
 ##  Currently Learning  
-- Advanced React patterns and state management
-- Backend integration with Firebase & MongoDB
-- Advanced Data Structures & Algorithms
-- Problem Solving techniques and optimization
-- Full-Stack Development best practices
+- Advanced Java and OOP
+- Data Structures and Algorithms
+- Spring Boot and REST API Development
+- System Design fundamentals
+- Full-Stack Development
+- Problem Solving and Optimization
 
 ---
 
