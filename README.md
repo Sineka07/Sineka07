@@ -130,9 +130,9 @@ Interested in **full-stack development** and always eager to improve and learn s
 
 | Platform | Problems Solved | Max Rating |
 |----------|----------------|------------|
-| **LeetCode** | Verify on Codolio | 1798 |
-| **CodeChef** | 1,569 | 1618 |
-| **CodeForces** | 52 | 1010 |
+| **LeetCode** | 570+ | 1798 |
+| **CodeChef** | 1,570+ | 1618 |
+| **CodeForces** | 50+ | 1010 |
 | **GeeksForGeeks** | 189+ | - |
 | **CodeStudio** |  -  | 1579 |
 | **AtCoder** | - | 90 |
