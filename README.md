@@ -170,22 +170,21 @@ Interested in **full-stack development** and always eager to improve and learn s
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sineka07/Sineka07/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sineka07/Sineka07/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Sineka07/Sineka07/output/github-snake.svg" />
+  <!-- <img alt="github-snake" src="https://raw.githubusercontent.com/Sineka07/Sineka07/output/github-snake.svg" /> -->
 </picture>
 
 </div>  
 
 ---
 
-##  GitHub Trophies
 
-<div align="center">
+
+<!-- <div align="center">##  GitHub Trophies
 
 <img src="https://github-profile-trophy.vercel.app/?username=Sineka07&theme=darkhub&no-frame=true&row=1&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies" />
 
-</div>
+</div> -->
 
----
 
 ##  Currently Learning  
 - Advanced Java and OOP
